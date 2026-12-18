@@ -1,16 +1,16 @@
 <div align="center">
 
-# Hi, I'm Sabana K K 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4c75,100:3282b8&height=200&section=header&text=Sabana%20K%20K&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20Django%20%C2%B7%20Odoo&descSize=18&descAlignY=60" alt="Sabana K K banner" />
 
-### Python Backend Engineer · Python Full Stack Engineer · Django Developer · Odoo Developer
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3282B8&center=true&vCenter=true&width=640&lines=Python+Developer;Python+Backend+Engineer;Python+Full+Stack+Engineer;Django+%C2%B7+REST+APIs+%C2%B7+Odoo)](https://github.com/sabanak)
 
 📍 Calicut, Kerala, India
 
-![Open to work](https://img.shields.io/badge/Open_to-new_Python_opportunities-2ea44f?style=for-the-badge)
+![Open to work](https://img.shields.io/badge/Open_to-new_Python_opportunities-2ea44f?style=for-the-badge&logo=python&logoColor=white)
 
-[![Email](https://img.shields.io/badge/Email-ss.sabana8%40gmail.com-0f4c75?style=flat-square&logo=gmail&logoColor=white)](mailto:ss.sabana8@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sabanakk-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sabanakk)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sabanak.pythonanywhere.com-0f4c75?style=flat-square&logo=googlechrome&logoColor=white)](https://sabanak.pythonanywhere.com)
+[![Email](https://img.shields.io/badge/Email-ss.sabana8%40gmail.com-0f4c75?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ss.sabana8@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sabanakk-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sabanakk)
+[![Portfolio](https://img.shields.io/badge/Portfolio-visit-3282b8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sabanak.pythonanywhere.com)
 
 </div>
 
@@ -18,23 +18,26 @@
 
 ## 👩‍💻 About Me
 
-I build web applications, REST APIs and backend solutions with Python and Django, and I customize Odoo 17/18 modules for accounting, sales, project and subscription workflows. I'm currently working on StockGuard, a Django-based inventory system that stops small retailers from overselling and warns them before items run out.
+I build web applications, REST APIs and backend solutions with Python and Django, and I customize Odoo 17/18 modules for accounting, sales, project and subscription workflows.
+
+🔭 **Currently working on:** StockGuard, a Django-based inventory system that stops small retailers from overselling and warns them before items run out.
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,bootstrap,postgres,mysql,mongodb,git,github,vercel&perline=7" alt="Tech stack icons" />
+
+![Odoo](https://img.shields.io/badge/Odoo_17%2F18-714b67?style=for-the-badge&logo=odoo&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST-a30000?style=for-the-badge&logo=django&logoColor=white)
+
+</div>
 
 ---
 
 ## 🐍 Python & Django
-
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092e20?style=flat-square&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST-a30000?style=flat-square&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952b3?style=flat-square&logo=bootstrap&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white)
 
 ### 🚀 Personal Projects
 
@@ -55,19 +58,24 @@ I build web applications, REST APIs and backend solutions with Python and Django
 
 ## 🧩 Python & Odoo
 
-![Odoo](https://img.shields.io/badge/Odoo_17%2F18-714b67?style=flat-square&logo=odoo&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![XML](https://img.shields.io/badge/XML_Views-0060ac?style=flat-square&logo=xml&logoColor=white)
-![QWeb](https://img.shields.io/badge/QWeb_Reports-714b67?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
-
-### 📦 Custom Modules Built
-
 | Module | What it does |
 |:---|:---|
 | 📒 **Journal Entry Report** | Customized accounting module that generates PDF reports of journal entries. |
 | 🛠️ **Installation Management** | Enhanced Sales and Project modules: confirming a quotation for installable products creates a maintenance task under the related project. |
 | 🔁 **Subscription Visit Management** | Customized Subscription and Project modules: field-visit tasks are generated from subscription sales orders, and direct task creation under projects is restricted. |
+
+**Skills:** Custom module development · QWeb PDF reports · XML views · Workflow automation
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sabanak&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabanak&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
 
 ---
 
@@ -78,5 +86,7 @@ I build web applications, REST APIs and backend solutions with Python and Django
 I'm open to new Python opportunities. Feel free to reach out!
 
 [![Email me](https://img.shields.io/badge/Email_me-0f4c75?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ss.sabana8@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3282b8,100:0f4c75&height=100&section=footer" alt="footer" />
 
 </div>
