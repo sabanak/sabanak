@@ -2,7 +2,7 @@
 
 # Hi, I'm Sabana K K 👋
 
-### Python Developer · Django · Odoo
+### Python Backend Engineer · Python Full Stack Engineer · Django Developer · Odoo Developer
 
 📍 Calicut, Kerala, India
 
@@ -18,7 +18,7 @@
 
 ## 👩‍💻 About Me
 
-I build web applications, REST APIs and backend solutions with Python and Django, and I customize Odoo 17/18 modules for accounting, sales, project and subscription workflows. I'm currently building a 3D floral gifting website with interactive animated visuals.
+I build web applications, REST APIs and backend solutions with Python and Django, and I customize Odoo 17/18 modules for accounting, sales, project and subscription workflows. 
 
 ---
 
