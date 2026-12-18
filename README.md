@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4c75,100:3282b8&height=200&section=header&text=Sabana%20K%20K&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20Django%20%C2%B7%20Odoo&descSize=18&descAlignY=60" alt="Sabana K K banner" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:e8f4fd,100:bcdcf5&height=220&section=header&text=Sabana%20K%20K&fontSize=54&fontColor=0f4c75&fontAlignY=40&desc=Python%20Backend%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20Django%20%C2%B7%20Odoo&descSize=18&descColor=1f2933&descAlignY=62" alt="Sabana K K banner" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=3282B8&center=true&vCenter=true&width=640&lines=Python+Developer;Python+Backend+Engineer;Python+Full+Stack+Engineer;Django+%C2%B7+REST+APIs+%C2%B7+Odoo)](https://github.com/sabanak)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0F4C75&center=true&vCenter=true&width=640&lines=Python+Developer;Python+Backend+Engineer;Python+Full+Stack+Engineer;Django+%C2%B7+REST+APIs+%C2%B7+Odoo)](https://github.com/sabanak)
 
 📍 Calicut, Kerala, India
 
@@ -28,7 +28,7 @@ I build web applications, REST APIs and backend solutions with Python and Django
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,bootstrap,postgres,mysql,mongodb,git,github,vercel&perline=7" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,django,react,js,html,css,bootstrap,postgres,mysql,mongodb,git,github,vercel&perline=7&theme=light" alt="Tech stack icons" />
 
 ![Odoo](https://img.shields.io/badge/Odoo_17%2F18-714b67?style=for-the-badge&logo=odoo&logoColor=white)
 ![DRF](https://img.shields.io/badge/Django_REST-a30000?style=for-the-badge&logo=django&logoColor=white)
@@ -76,6 +76,6 @@ I'm open to new Python opportunities. Feel free to reach out!
 
 [![Email me](https://img.shields.io/badge/Email_me-0f4c75?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ss.sabana8@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3282b8,100:0f4c75&height=100&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:bcdcf5,100:e8f4fd&height=100&section=footer" alt="footer" />
 
 </div>
