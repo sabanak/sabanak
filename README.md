@@ -2,7 +2,7 @@
 
 **Python Backend Engineer | Python Full Stack Engineer | Django | Odoo**
 
-Calicut, Kerala, India · **Open to new Python opportunities**
+Calicut, Kerala, India · **Open to new Python opportunities(Remote)**
 
 [![Email](https://img.shields.io/badge/Email-ss.sabana8%40gmail.com-0f4c75?style=flat-square&logo=gmail&logoColor=white)](mailto:ss.sabana8@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sabanakk-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sabanakk)
