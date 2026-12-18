@@ -46,7 +46,7 @@ I build web applications, REST APIs and backend solutions with Python and Django
 | 💬 **Friend-Me** | Real-time chat app where users can message each other only after a friend request is accepted. Built with Django, React and WebSockets. | [Live](https://friend-me-five.vercel.app) · [Code](https://github.com/sabanak/Friend-Me) |
 | 🌸 **Luxaroma** | Responsive Django perfume store with cart management. | [Live](https://luxaroma.pythonanywhere.com) · [Code](https://github.com/sabanak/luxaroma) |
 | 🍩 **Donut Hub** | Responsive Django website that showcases a donut shop and its products. | [Live](https://donuthub.pythonanywhere.com) · [Code](https://github.com/sabanak/donuthub) |
-| 📦 **StockGuard** *(in development)* | Django-based inventory system that stops small retailers from overselling and warns them before items run out. | Coming soon |
+| 📦 **StockGuard** *(in development)* | Django-based inventory system that stops small retailers from overselling and warns them before items run out. |[Code](https://github.com/sabanak/stockguard) |
 
 ### 💼 Work Projects
 
