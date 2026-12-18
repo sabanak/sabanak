@@ -18,7 +18,7 @@
 
 ## 👩‍💻 About Me
 
-I build web applications, REST APIs and backend solutions with Python and Django, and I customize Odoo 17/18 modules for accounting, sales, project and subscription workflows. 
+I build web applications, REST APIs and backend solutions with Python and Django, and I customize Odoo 17/18 modules for accounting, sales, project and subscription workflows. I'm currently working on StockGuard, a Django-based inventory system that stops small retailers from overselling and warns them before items run out.
 
 ---
 
@@ -43,11 +43,13 @@ I build web applications, REST APIs and backend solutions with Python and Django
 | 💬 **Friend-Me** | Real-time chat app where users can message each other only after a friend request is accepted. Built with Django, React and WebSockets. | [Live](https://friend-me-five.vercel.app) · [Code](https://github.com/sabanak/Friend-Me) |
 | 🌸 **Luxaroma** | Responsive Django perfume store with cart management. | [Live](https://luxaroma.pythonanywhere.com) · [Code](https://github.com/sabanak/luxaroma) |
 | 🍩 **Donut Hub** | Responsive Django website that showcases a donut shop and its products. | [Live](https://donuthub.pythonanywhere.com) · [Code](https://github.com/sabanak/donuthub) |
+| 📦 **StockGuard** *(in development)* | Django-based inventory system that stops small retailers from overselling and warns them before items run out. | Coming soon |
 
 ### 💼 Work Projects
 
 - 🏪 **Pointupp Rewards Website:** merchant registration portal with document upload, help desk and registration modules, plus APIs for faster approvals.
 - 📊 **Soltom Retails:** app for real-time merchant operations with transaction and multi-business management, APIs for daily data uploads, PDF reports and sales graphs.
+- 🌷 **Petal & Poetry** *(in development)*: 3D floral gifting website with interactive, animated floral visuals.
 
 ---
 
