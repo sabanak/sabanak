@@ -1,4 +1,4 @@
-<p align="center">
+<p>
   <a href="https://sabanak.pythonanywhere.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
@@ -8,23 +8,23 @@
   </a>
 </p>
 
-<p align="center">
+<p>
   <strong>Python backends. Full stack Django applications. Odoo customization.</strong>
 </p>
 
-<p align="center">
+<p>
   <a href="https://sabanak.pythonanywhere.com"><img src="https://img.shields.io/badge/PORTFOLIO-0F4C75?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://friend-me-five.vercel.app"><img src="https://img.shields.io/badge/FRIEND--ME_DEMO-12263A?style=for-the-badge&amp;logo=django&amp;logoColor=5EB0E5" alt="Friend-Me live demo"></a>
   <a href="https://linkedin.com/in/sabanakk"><img src="https://img.shields.io/badge/LINKEDIN-12263A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
 </p>
 
-<p align="center">
+<p>
   <a href="#selected-work">Projects</a> &nbsp;·&nbsp;
   <a href="#tech-stack">Stack</a> &nbsp;·&nbsp;
   <a href="#lets-connect">Contact</a>
 </p>
 
-<p align="center">
+<p>
   <sub>Python Backend Engineer &nbsp;·&nbsp; Python Full Stack Engineer &nbsp;·&nbsp; Based in Kerala, India &nbsp;·&nbsp; Open to new Python opportunities</sub>
 </p>
 
@@ -118,6 +118,9 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
   <img src="https://img.shields.io/badge/PostgreSQL-12263A?style=flat-square&amp;logo=postgresql&amp;logoColor=5EB0E5" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/React-12263A?style=flat-square&amp;logo=react&amp;logoColor=5EB0E5" alt="React">
   <img src="https://img.shields.io/badge/JavaScript-12263A?style=flat-square&amp;logo=javascript&amp;logoColor=5EB0E5" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Pytest-12263A?style=flat-square&amp;logo=pytest&amp;logoColor=5EB0E5" alt="Pytest">
+  <img src="https://img.shields.io/badge/Ruff-12263A?style=flat-square&amp;logo=ruff&amp;logoColor=5EB0E5" alt="Ruff">
+  <img src="https://img.shields.io/badge/GitHub_Actions-12263A?style=flat-square&amp;logo=githubactions&amp;logoColor=5EB0E5" alt="GitHub Actions">
 </p>
 
 | Area | What I work with |
@@ -126,6 +129,7 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
 | **Odoo / ERP** | Odoo 17 · Odoo 18 · Custom Module Development · QWeb Reports · XML Views · Workflow Automation |
 | **Databases** | PostgreSQL · MySQL · MongoDB |
 | **Interfaces** | HTML · CSS · JavaScript · React JS · Bootstrap · Responsive Design |
+| **Quality & delivery** | Pytest · Ruff · GitHub Actions · Debugging · Testing |
 | **Tools & deployment** | Git · GitHub · PythonAnywhere · Vercel · Render |
 
 > **I build practical software around a clear problem.**
@@ -156,12 +160,12 @@ I'm open to **new Python backend, full stack and Odoo opportunities**. If your t
 
 ---
 
-<p align="center">
+<p>
   <strong>Thanks for visiting.</strong><br>
   <sub>If one of my projects helps you, a star or an issue is always appreciated.</sub>
 </p>
 
-<p align="center">
+<p>
   <a href="https://github.com/sabanak/Friend-Me">Explore Friend-Me ↗</a>
   &nbsp;·&nbsp;
   <a href="https://sabanak.pythonanywhere.com">View my portfolio ↗</a>
