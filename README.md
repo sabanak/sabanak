@@ -50,8 +50,8 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
         <code>JWT</code>
       </p>
       <p>
-        <a href="https://github.com/sabanak/Friend-Me"><strong>Source</strong></a> ·
-        <a href="https://friend-me-five.vercel.app">Live demo</a>
+        <a href="https://github.com/sabanak/Friend-Me"><strong>[Source]</strong></a> ·
+        <a href="https://friend-me-five.vercel.app">[Live demo]</a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -64,8 +64,8 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
         <code>Django</code>
       </p>
       <p>
-      <a href="https://github.com/sabanak/stockguard"><strong>Source</strong></a> 
-      <a href="https://github.com/sabanak/stockguard"><strong>Engineering Article</strong></a>·
+      <a href="https://github.com/sabanak/stockguard"><strong>[Source]</strong></a> 
+      <a href="https://github.com/sabanak/stockguard"><strong>[Engineering Article]</strong></a>·
       </p>
     </td>
   </tr>
