@@ -64,7 +64,8 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
         <code>Django</code>
       </p>
       <p>
-      <a href="https://github.com/sabanak/stockguard"><strong>Source</strong></a> ·
+      <a href="https://github.com/sabanak/stockguard"><strong>Source</strong></a> 
+      <a href="https://github.com/sabanak/stockguard"><strong>Engineering Article</strong></a>·
       </p>
     </td>
   </tr>
@@ -107,7 +108,7 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
 | :--- | :--- |
 | **[Luxaroma ↗](https://github.com/sabanak/luxaroma)** | Responsive Django perfume store with cart management. ([Live](https://luxaroma.pythonanywhere.com)) |
 | **[Donut Hub ↗](https://github.com/sabanak/donuthub)** | Responsive Django website that showcases a donut shop and its products. ([Live](https://donuthub.pythonanywhere.com)) |
-| **Petal & Poetry** *(in development)* | 3D floral gifting website with interactive, animated floral visuals. |
+
 
 ## Tech stack
 
