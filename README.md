@@ -65,7 +65,7 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
       </p>
       <p>
       <a href="https://github.com/sabanak/stockguard"><strong>Source</strong></a> .
-      <a href="https://github.com/sabanak/stockguard"> Engineering Article</a>
+      <a href="https://github.com/sabanak/stockguard"> Engineering Case Study</a>
       </p>
     </td>
   </tr>
