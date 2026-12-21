@@ -64,7 +64,7 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
         <code>Django</code>
       </p>
       <p>
-        <sub><a href="https://github.com/sabanak/stockguard"></sub>
+      <a href="https://github.com/sabanak/stockguard">
       </p>
     </td>
   </tr>
