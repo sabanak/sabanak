@@ -56,7 +56,7 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
     </td>
     <td width="50%" valign="top">
       <sub>02 / INVENTORY SYSTEM · IN DEVELOPMENT</sub>
-      <h3>StockGuard</h3>
+      <h3><a href="https://github.com/sabanak/stockguard">StockGuard ↗</a></h3>
       <p><strong>Prevent overselling. Warn before stock runs out.</strong></p>
       <p>A Django-based inventory system for small retailers that stops overselling and warns them before items run out.</p>
       <p>
@@ -64,7 +64,7 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
         <code>Django</code>
       </p>
       <p>
-        <sub>Repository coming soon</sub>
+        <sub><a href="https://github.com/sabanak/stockguard"></sub>
       </p>
     </td>
   </tr>
