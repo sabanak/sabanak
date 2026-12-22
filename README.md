@@ -62,6 +62,8 @@ I'm currently working on **StockGuard**, a Django-based inventory system that st
       <p>
         <code>Python</code>
         <code>Django</code>
+        <code>DRF</code>
+        <code>PostgreSQL</code>
       </p>
       <p>
       <a href="https://github.com/sabanak/stockguard"><strong>Source</strong></a> .
